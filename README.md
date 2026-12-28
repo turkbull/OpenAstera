@@ -1,6 +1,6 @@
 # OpenAstera
 
-AsteraClient's base lvl source for newgen developers
+AsteraClient's base lvl source (Minecraft 26.4.1 fabric) for newgen developers
 
 small on purpose: an event bus, modules, settings, configs, commands, ClickGUI, HUD editor, custom fonts, and a few basic shits
 

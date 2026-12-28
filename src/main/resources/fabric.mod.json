@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "astera",
+	"version": "${version}",
+	"accessWidener": "astera.accesswidener",
+	"name": "OpenAstera",
+	"description": "Lightweight open-source Fabric client base for Minecraft 26.4.1.",
+	"authors": [
+		"Tinkoprof",
+		"Ezzoris"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/astera/textures/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			{
+				"value": "dev.astera.AsteraClient",
+				"adapter": "kotlin"
+			}
+		],
+		"client": [
+			{
+				"value": "dev.astera.AsteraClient",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"mixins": [
+		"astera.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*"
+	}
+}

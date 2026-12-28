@@ -1,0 +1,52 @@
+# gradle
+
+.gradle/
+.gradle-user/
+.gradle-user-verify/
+.kotlin/
+build/
+buildSrc/.gradle/
+buildSrc/build/
+!**/src/**/build/
+out/
+classes/
+
+# eclipse
+
+*.launch
+
+# idea
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# vscode
+
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# macos
+
+*.DS_Store
+
+# fabric
+
+run/
+
+# java
+
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+# logs and local secrets
+
+logs/
+*.log
+.env
+.env.*
